@@ -18,8 +18,8 @@
             <label for="productoId" class="form-label">Producto</label>
             <select id="productoId" name="productoId" class="form-control" required>
                 <option value="">Seleccione un producto</option>
-                <option th:each="producto : ${productos}" 
-                        th:value="${producto.id}" 
+                <option th:each="producto : ${productos}"
+                        th:value="${producto.id}"
                         th:text="${producto.nombre}">
                 </option>
             </select>
